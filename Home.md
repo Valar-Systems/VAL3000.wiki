@@ -14,3 +14,15 @@ If you would like more advanced firmware, consider using the [Ropener](https://g
 
 ## Learn more about Stepper Motors
 Please consider downloading this [PDF](https://valarsystems.com/products/controlling-trinamic-drivers-pdf?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web) for a more advanced guide on programming stepper motor drivers
+
+## Driving the TMC2209
+There are two ways to drive the TMC2209
+
+1. STEP/DIR interface
+2. Internal Pulse Generator
+
+In short: It's recommended to use the internal pulse generator, otherwise the ESP32 cannot be used for any other function.
+
+Ste
+
+
