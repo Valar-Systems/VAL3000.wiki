@@ -33,6 +33,6 @@ When using the STEP pin, the quick HIGH/LOW pulse is required to make the TMC220
 
 ### Internal Pulse Generator
 
-TO use the pulse generator, simply set the velocity you would like to move, such as driver.VACTUAL(500). To stop the motor, set velocity to zero. To monitor position, the TMC2209 triggers an interrupt on the INDEX pin which the ESP32 registers and counts. 
+To use the pulse generator, simply set the velocity you would like to move, such as driver.VACTUAL(500). To stop the motor, set velocity to zero. To monitor position, the TMC2209 triggers an interrupt on the INDEX pin which the ESP32 registers and counts. 
 
 
