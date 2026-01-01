@@ -5,4 +5,12 @@ Welcome to the VAL3000 wiki!
 
 To enter download mode, you need to **press and hold** BOOT button then **press and release** the RESET button, then **release **the BOOT button.
 
-To use Serial Monitor in Arduino, set Tools-> USB CDC on Boot->Enabled
+To use the Serial Monitor in Arduino, set **Tools-> USB CDC on Boot->Enabled**
+
+## Additional Firmware
+Simple firmware for this device can be found in the firmware folder. It's a good place to begin and get familiar with how the TMC2209 works and will have the motor spinning right away.
+
+If you would like more advanced firmware, consider using the [Ropener](https://github.com/Valar-Systems/Ropener) firmware. The Ropener is a smart curtain opener that allows you to open/close curtains via API or Matter integration with Apple Home/Google Home/ Home Assistant.
+
+## Learn more about Stepper Motors
+Please consider downloading this [PDF](https://valarsystems.com/products/controlling-trinamic-drivers-pdf?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web) for a more advanced guide on programming stepper motor drivers
