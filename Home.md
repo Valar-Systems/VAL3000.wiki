@@ -15,6 +15,8 @@ If you would like more advanced firmware, consider using the [Ropener](https://g
 ## Learn more about Stepper Motors
 Please consider downloading this [PDF](https://valarsystems.com/products/controlling-trinamic-drivers-pdf?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web) for a more advanced guide on programming stepper motor drivers
 
+Please reference the datasheet whenever possible [here](https://www.analog.com/media/en/technical-documentation/data-sheets/tmc2209_datasheet_rev1.09.pdf
+)
 ## Driving the TMC2209
 There are two ways to drive the TMC2209
 
@@ -23,6 +25,14 @@ There are two ways to drive the TMC2209
 
 In short: It's recommended to use the internal pulse generator, otherwise the ESP32 cannot be used for any other function.
 
-Ste
+### STEP/DIR interface
+
+The ESP32 is connected to the STEP and DIR pins of the TMC2209. If you would like to use these pins for a different purpose, two 0R resistors have been placed. Remove these resistors to disconnect the pins from the STEP/DIR interface. You can then use the large vias as GPIO pins.
+
+When using the STEP pin, the quick HIGH/LOW pulse is required to make the TMC2209 move one microstep. This pulsing uses the entire CPU cycle, therefore the ESP32 cannot be used for any other task, including Wi-Fi as that will cause stuttering in the motor.
+
+### Internal Pulse Generator
+
+TO use the pulse generator, simply set the velocity you would like to move, such as driver.VACTUAL(500). To stop the motor, set velocity to zero. To monitor position, the TMC2209 triggers an interrupt on the INDEX pin which the ESP32 registers and counts. 
 
 
