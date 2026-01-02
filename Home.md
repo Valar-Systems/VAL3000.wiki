@@ -54,4 +54,6 @@ When using the STEP pin, the quick HIGH/LOW pulse is required to make the TMC220
 
 To use the pulse generator, simply set the velocity you would like to move, such as driver.VACTUAL(500). To stop the motor, set velocity to zero. To monitor position, the TMC2209 triggers an interrupt on the INDEX pin which the ESP32 registers and counts. 
 
+### Attaching to motor
 
+The four mounting holes are designed to fit a NEMA 17 motor. 3D print the standoffs and remove 2 of the M3 screws from the stepper motor. Find two screws that are about **7mm longer** than the screws you removed. 
