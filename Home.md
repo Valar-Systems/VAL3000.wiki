@@ -11,7 +11,7 @@ If any information is missing here, please update the wiki or create an issue.
 1. The TMC2209 has a voltage range of 4.75V-29V
 2. The DC/DC switching [regulator](https://www.digikey.com/en/products/detail/diodes-incorporated/AP63203QWU-7/16548045) has a voltage range of 3.8V-32V
 
-For stepper motors, higher voltage allows for more torque at higher speeds as can be see in [Lin Engineering's](https://www.linengineering.com/products/stepper-motors/hybrid-stepper-motors/4209-series/4209M-01P)Torque Curve calculator. A stepper motor can run at 5V with maximum torque but the speed must be kept very low.
+For stepper motors, higher voltage allows for more torque at higher speeds as can be see in [Lin Engineering's](https://www.linengineering.com/products/stepper-motors/hybrid-stepper-motors/4209-series/4209M-01P) Torque Curve calculator. A stepper motor can run at 5V with maximum torque but the speed must be kept very low.
 
 ### Current
 Current draw is based on the irun setting of the TMC2209. This board uses a 0.1 mOhm current sense resistor, which allows a maximum current draw of 1.92A RMS (reference section 8, Selecting Sense Resistors, of the datasheet).
