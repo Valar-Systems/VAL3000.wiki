@@ -7,7 +7,7 @@ If any information is missing here, please update the wiki or create an issue.
 **Note**: This board does **NOT** have reverse polarity protection.
 
 ### Voltage
-Keep in mind:
+
 1. The TMC2209 has a voltage range of 4.75V-29V
 2. The DC/DC switching [regulator](https://www.digikey.com/en/products/detail/diodes-incorporated/AP63203QWU-7/16548045) has a voltage range of 3.8V-32V
 
