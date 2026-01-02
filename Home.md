@@ -1,6 +1,11 @@
-Welcome to the VAL3000 wiki!
+# Welcome to the VAL3000 wiki!
 
 If any information is missing here, please update the wiki or create an issue.
+
+Consider downloading this [PDF](https://valarsystems.com/products/controlling-trinamic-drivers-pdf?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web) for a more advanced guide on programming stepper motor drivers.
+
+Please reference the datasheet whenever possible [here](https://www.analog.com/media/en/technical-documentation/data-sheets/tmc2209_datasheet_rev1.09.pdf
+).
 
 ## Power Requirements
 
@@ -31,11 +36,6 @@ Simple firmware for this device can be found in the firmware folder. It's a good
 
 If you would like more advanced firmware, consider using the [Ropener](https://github.com/Valar-Systems/Ropener) firmware. The Ropener is a smart curtain opener that allows you to open/close curtains via API or Matter integration with Apple Home/Google Home/ Home Assistant.
 
-## Learn more about Stepper Motors
-Please consider downloading this [PDF](https://valarsystems.com/products/controlling-trinamic-drivers-pdf?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web) for a more advanced guide on programming stepper motor drivers
-
-Please reference the datasheet whenever possible [here](https://www.analog.com/media/en/technical-documentation/data-sheets/tmc2209_datasheet_rev1.09.pdf
-)
 ## Driving the TMC2209
 There are two ways to drive the TMC2209
 
