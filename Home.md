@@ -14,7 +14,9 @@ Keep in mind:
 For stepper motors, higher voltage allows for more torque at higher speeds as can be see in [Lin Engineering's](https://www.linengineering.com/products/stepper-motors/hybrid-stepper-motors/4209-series/4209M-01P)Torque Curve calculator. A stepper motor can run at 5V with maximum torque but the speed must be kept very low.
 
 ### Current
-Current draw is based on the irun setting of the TMC2209
+Current draw is based on the irun setting of the TMC2209. This board uses a 0.1 mOhm current sense resistor, which allows a maximum current draw of 1.92A RMS (reference section 8, Selecting Sense Resistors, of the datasheet).
+
+Because the current draw is Root Mean Square current, it needs to be multiplied by 1.4 to find the maximum current draw. 1.92 x 1.4 = 2.7. If you plan to use the maximum current, be sure your power supply can supply at least 2.7A.
 
 
 ## Flashing new firmware
