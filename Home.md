@@ -1,5 +1,22 @@
 Welcome to the VAL3000 wiki!
 
+If any information is missing here, please update the wiki or create an issue.
+
+## Power Requirements
+
+**Note**: This board does **NOT** have reverse polarity protection.
+
+### Voltage
+Keep in mind:
+1. The TMC2209 has a voltage range of 4.75V-29V
+2. The DC/DC switching [regulator](https://www.digikey.com/en/products/detail/diodes-incorporated/AP63203QWU-7/16548045) has a voltage range of 3.8V-32V
+
+For stepper motors, higher voltage allows for more torque at higher speeds as can be see in [Lin Engineering's](https://www.linengineering.com/products/stepper-motors/hybrid-stepper-motors/4209-series/4209M-01P)Torque Curve calculator. A stepper motor can run at 5V with maximum torque but the speed must be kept very low.
+
+### Current
+Current draw is based on the irun setting of the TMC2209
+
+
 ## Flashing new firmware
 **Note:** The USB is connected directly to the ESP32 and uses USB CDC mode. There is **no** USB to UART bridge, like the CP2102. When flashing the ESP32 for the **first time**, you **need to manually** enter boot/download mode using the Boot and Reset button. After successfully uploading new firmware, you will not need to do this manually again, the Arduino IDE will automatically do it for you.
 
