@@ -2,6 +2,10 @@
 
 If any information is missing here, please update the wiki or create an issue.
 
+The electronic schematic can be found [here](https://github.com/Valar-Systems/VAL3000/blob/main/docs/schematic.pdf)
+
+<img src="https://github.com/Valar-Systems/VAL3000/blob/main/docs/media/6.jpg" width="500">
+
 Consider downloading this [PDF](https://valarsystems.com/products/controlling-trinamic-drivers-pdf?utm_source=copyToPasteBoard&utm_medium=product-links&utm_content=web) for a more advanced guide on programming stepper motor drivers.
 
 Please reference the datasheet whenever possible [here](https://www.analog.com/media/en/technical-documentation/data-sheets/tmc2209_datasheet_rev1.09.pdf
